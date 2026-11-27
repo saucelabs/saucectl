@@ -10,7 +10,7 @@ sauce:
 defaults:
   timeout: 5m
 testcafe:
-  version: 3.7.6
+  version: 3.7.8
 rootDir: tests/e2e/testcafe/
 suites:
   - name: Chrome in sauce
@@ -18,7 +18,7 @@ suites:
     src:
       - "*.test.js"
     browserArgs: ["--disable-safe-browsing", "--disable-web-security", "--disable-notifications", "--deny-permission-prompts", "--disable-features=LocalNetworkAccessChecks"]
-    platformName: "macOS 12"
+    platformName: "macOS 13"
     compilerOptions:
       typescript:
         options:
