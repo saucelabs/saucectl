@@ -18,7 +18,7 @@ suites:
     src:
       - "*.test.js"
     browserArgs: ["--disable-safe-browsing", "--disable-web-security", "--disable-notifications", "--deny-permission-prompts", "--disable-features=LocalNetworkAccessChecks"]
-    platformName: "macOS 12"
+    platformName: "macOS 13"
     compilerOptions:
       typescript:
         options:
