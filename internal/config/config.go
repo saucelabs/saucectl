@@ -224,6 +224,7 @@ type Instrumentation struct {
 	Biometrics                  *bool `yaml:"biometrics,omitempty" json:"biometrics"`
 	Vitals                      *bool `yaml:"vitals,omitempty" json:"vitals"`
 	NetworkCapture              *bool `yaml:"networkCapture,omitempty" json:"networkCapture"`
+	CrashReporting              *bool `yaml:"crashReporting,omitempty" json:"crashReporting"`
 }
 
 // NetworkConditions represents custom network throttling conditions for real device testing.

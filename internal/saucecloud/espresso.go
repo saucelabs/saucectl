@@ -282,6 +282,7 @@ func (r *EspressoRunner) newStartOptions(
 				Vitals:                      s.AppSettings.Instrumentation.Vitals,
 				NetworkCapture:              s.AppSettings.Instrumentation.NetworkCapture,
 				BiometricsInterception:      s.AppSettings.Instrumentation.Biometrics,
+				CrashReporting:              s.AppSettings.Instrumentation.CrashReporting,
 			},
 		},
 	}
