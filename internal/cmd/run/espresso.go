@@ -82,6 +82,7 @@ func NewEspressoCmd() *cobra.Command {
 	sc.Bool("bypassScreenshotRestriction", "suite::appSettings::instrumentation::bypassScreenshotRestriction", false, "Configure app settings for real device to enable bypassing of screenshot restriction.")
 	sc.Bool("vitals", "suite::appSettings::instrumentation::vitals", false, "Configure app settings for real device to enable vitals.")
 	sc.Bool("networkCapture", "suite::appSettings::instrumentation::networkCapture", false, "Configure app settings for real device to capture network.")
+	sc.Bool("crashReporting", "suite::appSettings::instrumentation::crashReporting", false, "Configure app settings for real device to report app crashes to Sauce Labs Error Reporting.")
 	sc.Bool("biometrics", "suite::appSettings::instrumentation::biometrics", false, "Configure app settings for real device to intercept biometric authentication.")
 
 	// Network throttling

@@ -127,6 +127,7 @@ type Instrumentation struct {
 	BiometricsInterception      *bool `json:"biometrics,omitempty"`
 	Vitals                      *bool `json:"vitals,omitempty"`
 	NetworkCapture              *bool `json:"network_capture,omitempty"`
+	CrashReporting              *bool `json:"crash_reporting,omitempty"`
 }
 
 // Resigning represents mobile app instrumentation settings for iOS.
@@ -137,6 +138,7 @@ type Resigning struct {
 	BiometricsInterception *bool `json:"biometrics,omitempty"`
 	Vitals                 *bool `json:"vitals,omitempty"`
 	NetworkCapture         *bool `json:"network_capture,omitempty"`
+	CrashReporting         *bool `json:"crash_reporting,omitempty"`
 }
 
 // TunnelOptions represents the options that configure the usage of a tunnel when running tests in the Sauce Labs cloud.

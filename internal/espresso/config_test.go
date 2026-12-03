@@ -226,6 +226,7 @@ suites:
         vitals: false
         imageInjection: false
         bypassScreenshotRestriction: true
+        crashReporting: true
     devices:
       - name: "Device name"
         platformVersion: 8.1
@@ -266,6 +267,7 @@ suites:
 						Biometrics:                  nil,
 						Vitals:                      &falseValue,
 						NetworkCapture:              &trueValue,
+						CrashReporting:              &trueValue,
 					},
 				},
 				Devices: []config.Device{

@@ -79,6 +79,7 @@ func NewXCUITestCmd() *cobra.Command {
 	sc.Bool("sysAlertsDelay", "suite::appSettings::instrumentation::sysAlertsDelay", false, "Configure app settings for real device to delay system alerts.")
 	sc.Bool("vitals", "suite::appSettings::instrumentation::vitals", false, "Configure app settings for real device to enable vitals.")
 	sc.Bool("networkCapture", "suite::appSettings::instrumentation::networkCapture", false, "Configure app settings for real device to capture network.")
+	sc.Bool("crashReporting", "suite::appSettings::instrumentation::crashReporting", false, "Configure app settings for real device to report app crashes to Sauce Labs Error Reporting.")
 	sc.Bool("biometrics", "suite::appSettings::instrumentation::biometrics", false, "Configure app settings for real device to intercept biometric authentication.")
 	sc.Bool("groupDirectory", "suite::appSettings::instrumentation::groupDirectory", false, "Configure app settings for real device to enable group directory access.")
 

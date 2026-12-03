@@ -226,6 +226,7 @@ func (r *XcuitestRunner) startJob(jobOpts chan<- job.StartOptions, appFileID, te
 				BiometricsInterception: s.AppSettings.Instrumentation.Biometrics,
 				Vitals:                 s.AppSettings.Instrumentation.Vitals,
 				NetworkCapture:         s.AppSettings.Instrumentation.NetworkCapture,
+				CrashReporting:         s.AppSettings.Instrumentation.CrashReporting,
 			},
 		},
 	}

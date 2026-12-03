@@ -314,6 +314,10 @@
                     "description": "Configure app settings for real device to capture network.",
                     "type": "boolean"
                   },
+                  "crashReporting": {
+                    "description": "Configure app settings for real device to report app crashes to Sauce Labs Error Reporting.",
+                    "type": "boolean"
+                  },
                   "biometrics": {
                     "description": "Configure app settings for real device to intercept biometric authentication.",
                     "type": "boolean"
